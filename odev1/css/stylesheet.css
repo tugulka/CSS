@@ -1,0 +1,41 @@
+/*********** Layout ***********/
+
+/* class -> .text-red{} */
+/* id -> #id-bilgisi {} */
+body{
+    background-color: #EEEEEE;
+    font-family: "Roboto Condensed", sans-serif;
+}
+h1, h2, h3,p {
+    text-align: center;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+h1 {
+    color: #11224e;
+    font-size: 64px;
+}
+h2 {
+    color: #f87b1b;
+    font-size: 48px;
+}
+h3 {
+    color: #cbd99b;
+    font-size: 40px;
+}
+p{
+    text-align: center;
+    font-size: 24px;
+    max-width: 1500;
+    margin: 0 auto
+}
+a{
+    margin: 0 10px;
+}
+a img {
+  width: 500px;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+}
